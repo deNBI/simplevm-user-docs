@@ -153,7 +153,7 @@ image, you can write the following parameters into a single `.json` file:
 Then, you can use it to create the VM via command line:
 
 ```shell
-curl -H 'Content-Type: application/json' -X POST https://simplevm.denbi.de/portak/api/vms/ -d '@YOUR_JSON_FILE.json' -H "X-API-KEY: YOUR_API_KEY"
+curl -H 'Content-Type: application/json' -X POST https://simplevm.denbi.de/portal/api/vms/ -d '@YOUR_JSON_FILE.json' -H "X-API-KEY: YOUR_API_KEY"
 ```
 
 <br>
