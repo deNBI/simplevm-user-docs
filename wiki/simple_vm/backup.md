@@ -32,7 +32,7 @@ See [Resource modifications]({{extra.cloud_portal_wiki_link}}portal/modification
     - To back up data from different virtual machines.
     - To restore data without booting a new virtual machine.
     
-    Data saved on a volume is somewhat independend of the state of your compute system, i.e., it is stored safely even if 
+    Data saved on a volume is somewhat independent of the state of your compute system, i.e., it is stored safely even if 
     you corrupt your virtual machine.
 
 You have different ways to save data on a volume:  
