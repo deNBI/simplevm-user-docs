@@ -8,7 +8,7 @@ Regarding group and project permissions please have a look [here](./permissions.
 When clicking on a certain project, the project overview gets shown.
 ![user_management](./img/project_management/project_overview.png)
 It shows an overview of the resources available for the project and holds links to the most important features as starting of machines and creating volumes specifically for the project shown.
-Under "Open Registration" project administators are able to create an invitation link, that can be used to add more users to the project.
+Under "Open Registration" project administrators are able to create an invitation link, that can be used to add more users to the project.
 
 ## Instances
 

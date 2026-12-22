@@ -221,6 +221,6 @@ If you experience any troubles, contact the helpdesk at [cloud-helpdesk@denbi.de
 There are cases where your SSH private key can be damaged or leaked, which endangers the security of your
 virtual machines. A keypair can be compromised when its private key is stolen by an attacker or uploaded
 to a public website, or when the device storing the private key is lost.<br>
-Should you posess a SSH key that might be compromised, please contact the helpdesk at
+Should you possess a SSH key that might be compromised, please contact the helpdesk at
 [cloud-helpdesk@denbi.de](mailto:cloud-helpdesk@denbi.de) with its public key so that we can block this
 keypair to prevent any unauthorized access with the compromised.

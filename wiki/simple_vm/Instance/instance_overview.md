@@ -32,7 +32,7 @@ All selected machines can then be deleted by clicking on "Delete Selected".
 
 #### Base Information
 
-Each machines is represented by a seperate clickable component.
+Each machines is represented by a separate clickable component.
 The header of the component shows the following information on first glance:
 
 - **Machine status**

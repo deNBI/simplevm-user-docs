@@ -122,14 +122,14 @@ Optionally, you can attach a volume to the participant machines.
 
 ![attach-new-volume](./img/workshop/attach_new_volume.png)
 /// caption
-Attaching a new volume for particpant machines
+Attaching a new volume for participant machines
 ///
 
 A new volume will be created and attached for each participant machine with the given configurations.
 
 ![attach-existing-volume](./img/workshop/attach_existing_volume.png)
 /// caption
-Attaching an existing volume for particpant machines
+Attaching an existing volume for participant machines
 ///
 
 You can also choose to attach one of your own existing volumes. In this case, your volume will be cloned multiple
@@ -290,7 +290,7 @@ and prevents troubleshooting when you actually want to conduct your workshop.
 ### Clone your volume to use for workshop machines
 
 You can start a machine with your own volume for all participants to provide additional or
-customized file data. Copies of your volume are made and attachted to every participant's machine
+customized file data. Copies of your volume are made and attached to every participant's machine
 respectively. (See also [here](workshop.md#start-virtual-machines-for-your-participants).)
 In case this progress fails, it might affect the original volume you are using,
 you should therefore clone your volume beforehand hand use the cloned copy for starting participant

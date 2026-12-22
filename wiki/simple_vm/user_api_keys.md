@@ -22,13 +22,13 @@ The Own Objects Only option is set on default. Deselecting it means that you wil
 
 You also need to enter an expiry date for your API key. You can use the buttons on the side to quick select a date after certain days.
 
-The generated key is displayed at the top of the API keys table. Since it contains authentication information, we will not store the key in the database. Please save the key somewhere safe and handle it with care. Should you fear that an API key is leaked or otherways compromised, simply delete it from the table.
+The generated key is displayed at the top of the API keys table. Since it contains authentication information, we will not store the key in the database. Please save the key somewhere safe and handle it with care. Should you fear that an API key is leaked or otherwise compromised, simply delete it from the table.
 
 ## Using API Keys
 
 After generation, you can use the API key to access the SimpleVM API. Here are some examples:
 
-To create a VM, you neeed additional information about your project and the resources available for your project. You can retrieve that information
+To create a VM, you need additional information about your project and the resources available for your project. You can retrieve that information
 with the following commands. You will need an API Key with the `project:read` scope.
 **All the following calls, if not stated elsewhise, are scoped to the project, you have created the API key in.**
 

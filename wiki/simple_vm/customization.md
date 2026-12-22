@@ -45,7 +45,7 @@ You may find a selection of research environments here you may use over your web
 In the future, you may find more research environments added.<br>
 
 ???+ info "Use with Anti-Virus Software"
-    In some situations, anti-virus sofware may cause you to experience connection problems with browser-based research environments. 
+    In some situations, anti-virus software may cause you to experience connection problems with browser-based research environments. 
     If you experience difficulties connecting, it is advisable to check whether your anti-virus software may be blocking the connection.
     
 

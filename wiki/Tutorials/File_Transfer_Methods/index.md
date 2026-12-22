@@ -2,7 +2,7 @@
 At some point you want to use your own data in the de.NBI Cloud or you would like to copy the results from your cloud computation to your local device. Here we present different ways to copy data from or to the de.NBI Cloud. This tutorial is meant for users of the simplified cloud access portal SimpleVM. In SimpleVM a connection to the VM is made via an IP-Adress and a Portnumber. Therefore your have to always specify the port number which is used to connect to the VM. de.NBI Cloud users which access their VMs via OpenStack directly connect to the default SSH port 22 which can be omitted.
 
 ## Different tools for different use cases
-There are different tools for copying files from/to the de.NBI Cloud each for different use cases. Under Linux you can choose between different comman line tools. Some of them can also be used with a graphical user interface (GUI) by using a file manager. For Windows users it may be best to use a GUI tool like [WinSCP](https://winscp.net/eng/index.php). This tutorial will cover the following Linux tools:
+There are different tools for copying files from/to the de.NBI Cloud each for different use cases. Under Linux you can choose between different command line tools. Some of them can also be used with a graphical user interface (GUI) by using a file manager. For Windows users it may be best to use a GUI tool like [WinSCP](https://winscp.net/eng/index.php). This tutorial will cover the following Linux tools:
 
 1. [scp](#1-scp-secure-copy-remote-file-copy-program) -- secure copy (remote file copy program)
 2. [sshfs](#2-sshfs-filesystem-client-based-on-ssh) -- filesystem client based on ssh 
@@ -74,7 +74,7 @@ sudo apt install sshfs
 First we need to install SSHFS on the local machine.
 
 We create a directory as a mount point from which the mounted file system will be available. You can choose any 
-direcotry name, but here we call it ``remotefs``. Our working directory in this case is ``/home/ubuntu/``.
+directory name, but here we call it ``remotefs``. Our working directory in this case is ``/home/ubuntu/``.
 
 ```
 mkdir remotefs
@@ -109,7 +109,7 @@ to fusermount to unmount it (e.g. ``fusermount -u subdir/remotefs``).
 
 
 ### <a name="Rsync"></a> 3. RSYNC -- a fast, versatile, remote (and local) file-copying tool 
-Rsync allows synchronization of two directories, e.g. a local and a remote directory. It checks for the differences between the directories and only transfers the differences which speeds up the file transfer a lot. Furthermore, the data can be compressed before transfer, to speed up the transfer. This feature renders Rsync perfect for frequent file transfers of large directories or backup purposes. Rsync offers a large number of options as it is a very powerfull tool. Here we only describe the basics for a very simple file transfer between a local and a remote machine. Please see the manual page for a complete list of options (``man rsync``).
+Rsync allows synchronization of two directories, e.g. a local and a remote directory. It checks for the differences between the directories and only transfers the differences which speeds up the file transfer a lot. Furthermore, the data can be compressed before transfer, to speed up the transfer. This feature renders Rsync perfect for frequent file transfers of large directories or backup purposes. Rsync offers a large number of options as it is a very powerful tool. Here we only describe the basics for a very simple file transfer between a local and a remote machine. Please see the manual page for a complete list of options (``man rsync``).
 
 #### Installation
 Rsync is installed by default on most Linux systems.
@@ -135,5 +135,5 @@ rsync -avu --progress -e "ssh -i mykeyfile -p <port>" <user>@<IP>:/remote/dir1/ 
 ```
 
 In some cases Rsync is not installed in the default installation path. In this case you have to tell where Rsync is installed on the remote machine with ``--rsync-path=/path/to/rsync``. 
-By default Rsync will delete files on the receiver side before any files are transfered. Rsync has very delicate options to delete files under different circumstances which cannot be covered in this tutorial. In case you are unsure what data will be transfered and/or deleted  you can start a trial run with the option ``--dry-run``. For detailed information consult the rsync manual page by typing ``man rsync``.
+By default Rsync will delete files on the receiver side before any files are transferred. Rsync has very delicate options to delete files under different circumstances which cannot be covered in this tutorial. In case you are unsure what data will be transfered and/or deleted  you can start a trial run with the option ``--dry-run``. For detailed information consult the rsync manual page by typing ``man rsync``.
 
